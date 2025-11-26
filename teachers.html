@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مدرسين المادة - خطوتك</title>
+<style>
+body{font-family:Cairo;background:#f5f6ff;padding:20px;}
+h1{text-align:center;color:#2637a3;}
+.teacher{background:white;padding:15px;margin:10px;border-radius:15px;box-shadow:0 0 10px #0002;cursor:pointer;font-size:18px;text-align:center;}
+</style>
+</head>
+<body>
+<h1>مدرسين المادة</h1>
+<div class="teacher" onclick="openProfile('محمد صلاح')">محمد صلاح</div>
+<div class="teacher" onclick="openProfile('رضا الفاروق')">رضا الفاروق</div>
+<div class="teacher" onclick="openProfile('ميس مي مجدي')">ميس مي مجدي</div>
+<div class="teacher" onclick="openProfile('انجلشاوي')">انجلشاوي</div>
+<div class="teacher" onclick="openProfile('عبدالحميد حامد')">عبدالحميد حامد</div>
+<div class="teacher" onclick="openProfile('شريف المصري')">شريف المصري</div>
+<div class="teacher" onclick="openProfile('وائل ميلاد')">وائل ميلاد</div>
+<div class="teacher" onclick="openProfile('عبقري اللغة')">عبقري اللغة</div>
+<div class="teacher" onclick="openProfile('أحمد الجوهري')">أحمد الجوهري</div>
+<div class="teacher" onclick="openProfile('محمد أيمن')">محمد أيمن</div>
+<div class="teacher" onclick="openProfile('جيو ماجد')">جيو ماجد</div>
+<div class="teacher" onclick="openProfile('سامح أحمد')">سامح أحمد</div>
+<div class="teacher" onclick="openProfile('أحمد رضوان')">أحمد رضوان</div>
+<div class="teacher" onclick="openProfile('محمد عبدالمعبود')">محمد عبدالمعبود</div>
+<div class="teacher" onclick="openProfile('حسام خليل')">حسام خليل</div>
+<div class="teacher" onclick="openProfile('كيرلس')">كيرلس</div>
+<div class="teacher" onclick="openProfile('محمود مجدي')">محمود مجدي</div>
+<div class="teacher" onclick="openProfile('محمد عبدالجواد')">محمد عبدالجواد</div>
+<div class="teacher" onclick="openProfile('خالد صقر')">خالد صقر</div>
+<div class="teacher" onclick="openProfile('عبدالله حبشي')">عبدالله حبشي</div>
+<div class="teacher" onclick="openProfile('عمرو الصيفي')">عمرو الصيفي</div>
+<div class="teacher" onclick="openProfile('جون جهب')">جون جهب</div>
+<script>
+function openProfile(name){localStorage.setItem('current_teacher',name);window.location.href='teacher_profile.html';}
+</script>
+</body>
+</html>
